@@ -80,7 +80,7 @@
 </h1>
 
 <p>
-    Hi, I'm Timon, 18 years old and one of my hobbies is programming.
+    Hi, I'm Timon, 20 years old and one of my hobbies is programming.
     <br>
     <br>
     I taught myself web development through learning-by-doing and have already successfully completed several projects. These include developing the website for the charity project 
@@ -95,7 +95,13 @@
     <a href="https://www.timondev.com" target="_blank">
         portfolio
     </a> 
-    and repositories or contact me via e-mail. 
+    and repositories or contact me 
+    <a href="https://www.timondev.com/contact" target="_blank">
+        here
+    </a> or via 
+    <a href="mailto:info@timondev.com" target="_blank">
+        e-mail
+    </a>. 
     <br>
     <br>
     I'm looking forward to your message :]
